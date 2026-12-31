@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T08:25:51.497Z",
+  "generated_at": "2026-12-31T08:25:09.258Z",
   "horizon_days": 45,
   "collection": {
     "requests": 313,
     "request_limit": 1300,
-    "response_bytes": 39349275,
-    "duration_ms": 212256,
+    "response_bytes": 39383459,
+    "duration_ms": 218312,
     "regions": [
       {
         "region": "nam",
         "requests": 237,
         "request_limit": 600,
-        "response_bytes": 24588782,
-        "duration_ms": 212256
+        "response_bytes": 24617041,
+        "duration_ms": 218312
       },
       {
         "region": "europe",
         "requests": 71,
         "request_limit": 400,
-        "response_bytes": 14636533,
-        "duration_ms": 147360
+        "response_bytes": 14642458,
+        "duration_ms": 87058
       },
       {
         "region": "asia-pacific",
         "requests": 5,
         "request_limit": 300,
         "response_bytes": 123960,
-        "duration_ms": 4483
+        "duration_ms": 4804
       }
     ]
   },
@@ -38,10 +38,10 @@
       "url": "https://www.bard.edu/conservatory/events/",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 594,
+      "duration_ms": 527,
       "collection_region": "nam"
     },
     {
@@ -50,10 +50,10 @@
       "url": "https://schoolofmusic.ucla.edu/calendar/",
       "timezone": "America/Los_Angeles",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 5,
       "requests": 6,
-      "duration_ms": 6136,
+      "duration_ms": 6545,
       "collection_region": "nam"
     },
     {
@@ -62,10 +62,10 @@
       "url": "https://music.ubc.ca/events/event/",
       "timezone": "America/Vancouver",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 1,
       "requests": 3,
-      "duration_ms": 3338,
+      "duration_ms": 3135,
       "collection_region": "nam"
     },
     {
@@ -74,10 +74,10 @@
       "url": "https://www.bu.edu/cfa/music/concerts-recitals/music-livestream/",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 240,
+      "duration_ms": 787,
       "collection_region": "nam"
     },
     {
@@ -87,11 +87,11 @@
       "timezone": "America/New_York",
       "status": "error",
       "last_success": "2026-12-19T08:18:04.739Z",
-      "consecutive_failures": 11,
+      "consecutive_failures": 12,
       "count": 0,
       "error": "Hartt broadcast card missing",
       "requests": 1,
-      "duration_ms": 229,
+      "duration_ms": 367,
       "collection_region": "nam"
     },
     {
@@ -100,10 +100,10 @@
       "url": "https://www.ithaca.edu/academics/school-music-theatre-and-dance/live/webcasting-schedule",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 239,
+      "duration_ms": 131,
       "collection_region": "nam"
     },
     {
@@ -112,10 +112,10 @@
       "url": "https://wfsu.org/fsumusic/",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 348,
+      "duration_ms": 393,
       "collection_region": "nam"
     },
     {
@@ -124,10 +124,10 @@
       "url": "https://www.potsdam.edu/academics/crane-school-music/crane-school-music-live-concert",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 61,
+      "duration_ms": 371,
       "collection_region": "nam"
     },
     {
@@ -136,10 +136,10 @@
       "url": "https://web.csulb.edu/colleges/cota/music/events/",
       "timezone": "America/Los_Angeles",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 2,
       "requests": 2,
-      "duration_ms": 1133,
+      "duration_ms": 1178,
       "collection_region": "nam"
     },
     {
@@ -148,10 +148,10 @@
       "url": "https://events.miami.edu/department/frost_school_of_music/calendar",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 1183,
+      "duration_ms": 2649,
       "collection_region": "nam"
     },
     {
@@ -160,10 +160,10 @@
       "url": "https://music.utexas.edu/events?field_cofaevent_types_target_id%5B0%5D=236",
       "timezone": "America/Chicago",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 164,
+      "duration_ms": 326,
       "collection_region": "nam"
     },
     {
@@ -172,10 +172,10 @@
       "url": "https://boyer.temple.edu/events",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 4,
       "requests": 17,
-      "duration_ms": 15695,
+      "duration_ms": 15986,
       "collection_region": "nam"
     },
     {
@@ -185,11 +185,11 @@
       "timezone": "America/New_York",
       "status": "error",
       "last_success": "2026-12-26T08:18:57.733Z",
-      "consecutive_failures": 4,
+      "consecutive_failures": 5,
       "count": 0,
       "error": "Baldwin Wallace calendar format changed",
       "requests": 1,
-      "duration_ms": 195,
+      "duration_ms": 248,
       "collection_region": "nam"
     },
     {
@@ -198,10 +198,10 @@
       "url": "https://www.bgsu.edu/musical-arts/events/live-streaming.html",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
-      "count": 6,
+      "last_success": "2026-12-31T08:21:08.059Z",
+      "count": 7,
       "requests": 2,
-      "duration_ms": 573,
+      "duration_ms": 744,
       "collection_region": "nam"
     },
     {
@@ -210,10 +210,10 @@
       "url": "https://events.cmu.edu/music/",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 382,
+      "duration_ms": 388,
       "collection_region": "nam"
     },
     {
@@ -222,10 +222,10 @@
       "url": "https://www.duq.edu/academics/colleges-and-schools/music/iemma/iemma-broadcast-network.php",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 1,
       "requests": 1,
-      "duration_ms": 186,
+      "duration_ms": 483,
       "collection_region": "nam"
     },
     {
@@ -234,10 +234,10 @@
       "url": "https://calendar.pitt.edu/department/department_of_music",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 279,
+      "duration_ms": 554,
       "collection_region": "nam"
     },
     {
@@ -247,11 +247,11 @@
       "timezone": "America/New_York",
       "status": "error",
       "last_success": "2026-12-10T08:27:26.857Z",
-      "consecutive_failures": 20,
+      "consecutive_failures": 21,
       "count": 0,
       "error": "Case Western calendar entries missing",
       "requests": 1,
-      "duration_ms": 90,
+      "duration_ms": 162,
       "collection_region": "nam"
     },
     {
@@ -260,10 +260,10 @@
       "url": "https://music.utoronto.ca/events",
       "timezone": "America/Toronto",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 4,
       "requests": 42,
-      "duration_ms": 41061,
+      "duration_ms": 41056,
       "collection_region": "nam"
     },
     {
@@ -272,10 +272,10 @@
       "url": "https://music.stanford.edu/events",
       "timezone": "America/Los_Angeles",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 19,
-      "duration_ms": 18259,
+      "duration_ms": 18276,
       "collection_region": "nam"
     },
     {
@@ -284,10 +284,10 @@
       "url": "https://music.yale.edu/live",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 2,
-      "duration_ms": 1360,
+      "duration_ms": 1602,
       "collection_region": "nam"
     },
     {
@@ -296,10 +296,10 @@
       "url": "https://cupresents.org/performances",
       "timezone": "America/Denver",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 11,
       "requests": 16,
-      "duration_ms": 15286,
+      "duration_ms": 15237,
       "collection_region": "nam"
     },
     {
@@ -308,10 +308,10 @@
       "url": "https://blair.vanderbilt.edu/livestreams/",
       "timezone": "America/Chicago",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 2,
       "requests": 1,
-      "duration_ms": 1289,
+      "duration_ms": 1600,
       "collection_region": "nam"
     },
     {
@@ -320,10 +320,10 @@
       "url": "https://music.uiowa.edu/events/school-music-livestream",
       "timezone": "America/Chicago",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 5,
       "requests": 6,
-      "duration_ms": 5468,
+      "duration_ms": 5508,
       "collection_region": "nam"
     },
     {
@@ -332,10 +332,10 @@
       "url": "https://liveatjacobs.music.indiana.edu/",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 284,
+      "duration_ms": 324,
       "collection_region": "nam"
     },
     {
@@ -344,10 +344,10 @@
       "url": "https://music.osu.edu/events",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 20,
-      "duration_ms": 19200,
+      "duration_ms": 19536,
       "collection_region": "nam"
     },
     {
@@ -356,10 +356,10 @@
       "url": "https://www.ohio.edu/fine-arts/music",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
-      "count": 2,
+      "last_success": "2026-12-31T08:21:08.059Z",
+      "count": 3,
       "requests": 1,
-      "duration_ms": 550,
+      "duration_ms": 812,
       "collection_region": "nam"
     },
     {
@@ -368,10 +368,10 @@
       "url": "https://recording.music.unt.edu/webcasts",
       "timezone": "America/Chicago",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 5,
       "requests": 1,
-      "duration_ms": 938,
+      "duration_ms": 1151,
       "collection_region": "nam"
     },
     {
@@ -380,10 +380,10 @@
       "url": "https://music.uwo.ca/events/livestream/index.html",
       "timezone": "America/Toronto",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 4,
       "requests": 1,
-      "duration_ms": 203,
+      "duration_ms": 254,
       "collection_region": "nam"
     },
     {
@@ -392,10 +392,10 @@
       "url": "https://www.curtis.edu/curtis-performances/watch-listen/",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 5,
       "requests": 6,
-      "duration_ms": 5017,
+      "duration_ms": 5030,
       "collection_region": "nam"
     },
     {
@@ -404,10 +404,10 @@
       "url": "https://www.cim.edu/concerts-events",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 0,
       "requests": 33,
-      "duration_ms": 32363,
+      "duration_ms": 32425,
       "collection_region": "nam"
     },
     {
@@ -416,10 +416,10 @@
       "url": "https://www.esm.rochester.edu/live/",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 20,
       "requests": 1,
-      "duration_ms": 1369,
+      "duration_ms": 1454,
       "collection_region": "nam"
     },
     {
@@ -428,10 +428,10 @@
       "url": "https://colburnschool.edu/livestream/",
       "timezone": "America/Los_Angeles",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
-      "count": 5,
+      "last_success": "2026-12-31T08:21:08.059Z",
+      "count": 6,
       "requests": 1,
-      "duration_ms": 240,
+      "duration_ms": 178,
       "collection_region": "nam"
     },
     {
@@ -440,10 +440,10 @@
       "url": "https://www.msmnyc.edu/livestream/",
       "timezone": "America/New_York",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 5,
       "requests": 2,
-      "duration_ms": 1145,
+      "duration_ms": 1154,
       "collection_region": "nam"
     },
     {
@@ -452,10 +452,10 @@
       "url": "https://www.music.northwestern.edu/live",
       "timezone": "America/Chicago",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
-      "count": 9,
+      "last_success": "2026-12-31T08:21:08.059Z",
+      "count": 10,
       "requests": 1,
-      "duration_ms": 451,
+      "duration_ms": 860,
       "collection_region": "nam"
     },
     {
@@ -464,10 +464,10 @@
       "url": "https://music.rice.edu/events",
       "timezone": "America/Chicago",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 18,
       "requests": 22,
-      "duration_ms": 21600,
+      "duration_ms": 21618,
       "collection_region": "nam"
     },
     {
@@ -476,10 +476,10 @@
       "url": "https://www.sfcm.edu/experience/performance-calendar",
       "timezone": "America/Los_Angeles",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
-      "count": 3,
+      "last_success": "2026-12-31T08:21:08.059Z",
+      "count": 4,
       "requests": 15,
-      "duration_ms": 14277,
+      "duration_ms": 14034,
       "collection_region": "nam"
     },
     {
@@ -488,10 +488,10 @@
       "url": "https://www.lawrence.edu/academics/ensembles-performances/performances/webcasts/",
       "timezone": "America/Chicago",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:43.436Z",
+      "last_success": "2026-12-31T08:21:08.059Z",
       "count": 1,
       "requests": 1,
-      "duration_ms": 145,
+      "duration_ms": 290,
       "collection_region": "nam"
     },
     {
@@ -501,11 +501,11 @@
       "timezone": "America/New_York",
       "status": "error",
       "last_success": "2026-12-08T08:22:27.993Z",
-      "consecutive_failures": 22,
+      "consecutive_failures": 23,
       "count": 0,
       "error": "Boston calendar layout changed",
       "requests": 1,
-      "duration_ms": 165,
+      "duration_ms": 303,
       "collection_region": "nam"
     },
     {
@@ -515,11 +515,11 @@
       "timezone": "America/New_York",
       "status": "error",
       "last_success": "2026-12-09T08:26:28.132Z",
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "count": 0,
       "error": "Oberlin search layout changed",
       "requests": 1,
-      "duration_ms": 521,
+      "duration_ms": 635,
       "collection_region": "nam"
     },
     {
@@ -528,10 +528,10 @@
       "url": "https://www.mosconsv.tv/stream",
       "timezone": "Europe/Moscow",
       "status": "ok",
-      "last_success": "2026-12-30T08:22:03.705Z",
+      "last_success": "2026-12-31T08:21:15.966Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 1089,
+      "duration_ms": 912,
       "collection_region": "europe"
     },
     {
@@ -540,10 +540,10 @@
       "url": "https://www.udk-berlin.de/kalender/",
       "timezone": "Europe/Berlin",
       "status": "ok",
-      "last_success": "2026-12-30T08:22:03.705Z",
+      "last_success": "2026-12-31T08:21:15.966Z",
       "count": 2,
       "requests": 4,
-      "duration_ms": 3407,
+      "duration_ms": 3357,
       "collection_region": "europe"
     },
     {
@@ -553,11 +553,11 @@
       "timezone": "Europe/Madrid",
       "status": "error",
       "last_success": "2026-12-14T08:28:21.394Z",
-      "consecutive_failures": 16,
+      "consecutive_failures": 17,
       "count": 0,
       "error": "Reina Sofía Spanish date or clock changed",
       "requests": 7,
-      "duration_ms": 15871,
+      "duration_ms": 10898,
       "collection_region": "europe"
     },
     {
@@ -567,11 +567,11 @@
       "timezone": "Europe/Vienna",
       "status": "error",
       "last_success": "2026-12-14T08:28:21.394Z",
-      "consecutive_failures": 16,
+      "consecutive_failures": 17,
       "count": 0,
       "error": "Bruckner calendar now requires pagination",
       "requests": 2,
-      "duration_ms": 6300,
+      "duration_ms": 4989,
       "collection_region": "europe"
     },
     {
@@ -580,10 +580,10 @@
       "url": "https://www.rcm.ac.uk/events/live/",
       "timezone": "Europe/London",
       "status": "ok",
-      "last_success": "2026-12-30T08:22:03.705Z",
+      "last_success": "2026-12-31T08:21:15.966Z",
       "count": 1,
       "requests": 1,
-      "duration_ms": 938,
+      "duration_ms": 1034,
       "collection_region": "europe"
     },
     {
@@ -592,10 +592,10 @@
       "url": "https://www.hfm-weimar.de/en/visiting/events/calendar",
       "timezone": "Europe/Berlin",
       "status": "ok",
-      "last_success": "2026-12-30T08:22:03.705Z",
+      "last_success": "2026-12-31T08:21:15.966Z",
       "count": 0,
       "requests": 55,
-      "duration_ms": 119043,
+      "duration_ms": 65155,
       "collection_region": "europe"
     },
     {
@@ -605,7 +605,7 @@
       "timezone": "Europe/Vaduz",
       "status": "error",
       "last_success": "2026-12-28T08:24:04.448Z",
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "count": 4,
       "error": "HTTP 403 from www.kulmag.live",
       "requests": 1,
@@ -618,10 +618,10 @@
       "url": "https://vcass.vic.edu.au/events",
       "timezone": "Australia/Melbourne",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:48.364Z",
+      "last_success": "2026-12-31T08:21:03.101Z",
       "count": 0,
       "requests": 3,
-      "duration_ms": 2176,
+      "duration_ms": 2194,
       "collection_region": "asia-pacific"
     },
     {
@@ -630,10 +630,10 @@
       "url": "https://finearts-music.unimelb.edu.au/about-us/mcm/conservatorium-streamed-concerts",
       "timezone": "Australia/Melbourne",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:48.364Z",
+      "last_success": "2026-12-31T08:21:03.101Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 1759,
+      "duration_ms": 1763,
       "collection_region": "asia-pacific"
     },
     {
@@ -642,10 +642,10 @@
       "url": "https://gma.geidai.ac.jp/",
       "timezone": "Asia/Tokyo",
       "status": "ok",
-      "last_success": "2026-12-30T08:21:48.364Z",
+      "last_success": "2026-12-31T08:21:03.101Z",
       "count": 0,
       "requests": 1,
-      "duration_ms": 548,
+      "duration_ms": 847,
       "collection_region": "asia-pacific"
     },
     {
@@ -767,7 +767,7 @@
       "type": "Chamber",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -788,7 +788,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -807,7 +807,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-bff920c0c3c22881"
     },
@@ -827,7 +827,7 @@
       "type": "Chamber",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "msm-3a8fe1b975a2c6bf"
     },
@@ -847,7 +847,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "msm-d5f1d1dfd4799f6e"
     },
@@ -867,7 +867,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "msm-9312bad16213c2d3"
     },
@@ -889,7 +889,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -908,7 +908,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-f762f2ec6c8a13f3"
     },
@@ -930,12 +930,12 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
       "id": "colorado-2cc07dd8e5c73200",
-      "title": "Roser Piano and Keyboard Alum Series: Spring 2027 Concert",
+      "title": "Roser Piano and Keyboard Alum Series: Cultural Identity, Belonging and Rediscovery Featuring Piano Selections by Tan Dun and Chen Yi",
       "start": "2027-01-16T02:30:00.000Z",
       "end": null,
       "program": "",
@@ -951,7 +951,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -970,7 +970,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-ebbba55158d688dc"
     },
@@ -992,7 +992,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -1011,7 +1011,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-cc5e65c6a4295d2c"
     },
@@ -1032,7 +1032,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -1051,7 +1051,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-36b49fc36f710e43"
     },
@@ -1072,12 +1072,12 @@
       "timezone": "America/New_York",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
       "id": "colorado-8f3f6da1c546f4c0",
-      "title": "Faculty Tuesdays: Jennifer DeDominici, Mezzo-Soprano, and Andrew Garland, Baritone",
+      "title": "Faculty Tuesdays: Songs and Sounds of the Silver Screen",
       "start": "2027-01-20T02:30:00.000Z",
       "end": null,
       "program": "",
@@ -1093,7 +1093,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -1112,7 +1112,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-a89ee5607dae7490"
     },
@@ -1132,7 +1132,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "msm-2ed00f64d35e79b4"
     },
@@ -1152,7 +1152,7 @@
       "type": "Jazz",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-8b4c09824639948f"
     },
@@ -1173,7 +1173,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "toronto-3bc5c0533dc7eda4"
     },
@@ -1193,7 +1193,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "colburn-dca96e0a9710506c"
     },
@@ -1213,7 +1213,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-461fc826880e634a"
     },
@@ -1235,7 +1235,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -1256,7 +1256,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -1275,7 +1275,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "msm-6e0cc5074dabea5c"
     },
@@ -1295,7 +1295,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-459ef27225d69902"
     },
@@ -1315,7 +1315,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-347b12ecbc78bd81"
     },
@@ -1335,7 +1335,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-40677f5a4e4e029e"
     },
@@ -1356,7 +1356,7 @@
       "type": "Voice & choral",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "toronto-62e00219ccab1eae"
     },
@@ -1378,7 +1378,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -1398,7 +1398,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "duquesne-18d78adf263d87df"
     },
@@ -1418,7 +1418,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-234506f0384f2cdb"
     },
@@ -1438,7 +1438,7 @@
       "timezone": "America/Los_Angeles",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "sfcm-29fd4f0163b2ea98"
     },
@@ -1459,7 +1459,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "temple-3f87af7b439b809e"
     },
@@ -1479,7 +1479,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-74eca33fd662cf9e"
     },
@@ -1499,7 +1499,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-c5180367165da02c"
     },
@@ -1519,7 +1519,7 @@
       "type": "Jazz",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "northwestern-f074f925b0681d55"
     },
@@ -1541,7 +1541,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -1560,7 +1560,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-9f4b64904e7829e7"
     },
@@ -1580,7 +1580,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-0883ca1cd66275fe"
     },
@@ -1602,7 +1602,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -1622,7 +1622,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "iowa-322a01782d0d088c"
     },
@@ -1643,7 +1643,7 @@
       "timezone": "Europe/Berlin",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:22:03.705Z",
+      "last_verified_at": "2026-12-31T08:21:15.966Z",
       "stale": false,
       "id": "udk-f4b922818ccfa144"
     },
@@ -1664,7 +1664,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -1683,7 +1683,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-d2c60a8898e4f35e"
     },
@@ -1704,7 +1704,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "toronto-a475d2f8c5686318"
     },
@@ -1724,7 +1724,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "colburn-016ca9d891ce6c0d"
     },
@@ -1744,7 +1744,7 @@
       "type": "Jazz",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-84721f266ff78c46"
     },
@@ -1764,7 +1764,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-52facc66ae3a6f0f"
     },
@@ -1784,7 +1784,7 @@
       "type": "Chamber",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-30fb72a9f1b588d5"
     },
@@ -1804,7 +1804,7 @@
       "type": "Jazz",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-ba46bb645dc9a28f"
     },
@@ -1824,7 +1824,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-26b15dd9bc5de533"
     },
@@ -1846,7 +1846,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -1865,7 +1865,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-5013bc083106a123"
     },
@@ -1886,7 +1886,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "temple-b4cde5dad9bfec38"
     },
@@ -1907,7 +1907,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "iowa-0d0cb7034f9588b1"
     },
@@ -1927,7 +1927,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "northwestern-d3f7deb413e21313"
     },
@@ -1947,7 +1947,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-c21f53bb2001ae7e"
     },
@@ -1967,7 +1967,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-c32b321d48af57b2"
     },
@@ -1987,7 +1987,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-f4783dde5063883b"
     },
@@ -2008,7 +2008,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2027,7 +2027,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-5f0470e1e32f0cc2"
     },
@@ -2047,7 +2047,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-b23a09af040bba94"
     },
@@ -2067,7 +2067,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "colburn-03942881e246f85e"
     },
@@ -2087,7 +2087,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "northwestern-6a67639a95944e94"
     },
@@ -2109,7 +2109,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2128,7 +2128,7 @@
       "type": "Jazz",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-545128f813012bf6"
     },
@@ -2148,7 +2148,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-246ba02295268e64"
     },
@@ -2169,7 +2169,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "iowa-8e561b6d64b82a18"
     },
@@ -2189,7 +2189,7 @@
       "type": "Jazz",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "northwestern-6a000e3eeb22f9b0"
     },
@@ -2211,7 +2211,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2250,7 +2250,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-7fad8033a5b093e1"
     },
@@ -2270,7 +2270,7 @@
       "type": "Jazz",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-b1d75b0423130de5"
     },
@@ -2292,7 +2292,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2311,7 +2311,7 @@
       "timezone": "America/Los_Angeles",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "sfcm-f4d489d6dfd9d855"
     },
@@ -2351,7 +2351,7 @@
       "type": "Jazz",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-8b1cd6ee1f85d297"
     },
@@ -2371,7 +2371,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-6b3a2e7f4a297ec4"
     },
@@ -2393,7 +2393,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2414,7 +2414,7 @@
       "type": "Chamber",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2434,7 +2434,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:22:03.705Z",
+      "last_verified_at": "2026-12-31T08:21:15.966Z",
       "stale": false
     },
     {
@@ -2454,7 +2454,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "temple-78e83074b047d2eb"
     },
@@ -2474,7 +2474,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "eastman-a9757f140f93868d"
     },
@@ -2495,7 +2495,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "iowa-7c27cd0f39964346"
     },
@@ -2516,7 +2516,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2535,7 +2535,7 @@
       "type": "Jazz",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "northwestern-57a3c27cd96959f2"
     },
@@ -2555,7 +2555,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "northwestern-996fcc5b9663c42d"
     },
@@ -2575,7 +2575,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-7679670f8fe7e3f4"
     },
@@ -2597,7 +2597,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2618,7 +2618,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2639,7 +2639,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2659,7 +2659,7 @@
       "timezone": "America/New_York",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2678,7 +2678,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "northwestern-471fa6918d052b92"
     },
@@ -2698,7 +2698,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "colburn-1126268ca0570a29"
     },
@@ -2719,7 +2719,7 @@
       "type": "Chamber",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "iowa-55ec42ce13aecd19"
     },
@@ -2740,7 +2740,7 @@
       "timezone": "America/New_York",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2759,7 +2759,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "colburn-f615584b7721df6d"
     },
@@ -2779,7 +2779,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-3c951a450a8b5623"
     },
@@ -2801,7 +2801,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2822,7 +2822,7 @@
       "type": "Chamber",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2841,7 +2841,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "northwestern-776023fe978349a9"
     },
@@ -2861,7 +2861,7 @@
       "timezone": "America/Los_Angeles",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "sfcm-2f1936d1fdeed666"
     },
@@ -2883,7 +2883,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2903,7 +2903,7 @@
       "timezone": "America/New_York",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2924,7 +2924,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2944,7 +2944,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2965,7 +2965,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -2985,7 +2985,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "toronto-c4ffab8514af3d45"
     },
@@ -3026,7 +3026,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -3046,7 +3046,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -3065,7 +3065,7 @@
       "timezone": "America/Chicago",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "rice-d9acff675a88308b"
     },
@@ -3087,7 +3087,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -3127,7 +3127,7 @@
       "timezone": "Europe/Berlin",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:22:03.705Z",
+      "last_verified_at": "2026-12-31T08:21:15.966Z",
       "stale": false,
       "id": "udk-e5204c6115bc33a4"
     },
@@ -3148,7 +3148,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "temple-7bcf7306f2dfd04c"
     },
@@ -3170,7 +3170,7 @@
       "type": "Recital",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -3190,7 +3190,7 @@
       "type": "Orchestra",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -3211,7 +3211,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -3232,7 +3232,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -3252,7 +3252,7 @@
       "timezone": "America/New_York",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false
     },
     {
@@ -3271,7 +3271,7 @@
       "type": "Concert",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "northwestern-16b0034615e56fdf"
     },
@@ -3292,9 +3292,110 @@
       "timezone": "America/Vancouver",
       "free": true,
       "replay": "unknown",
-      "last_verified_at": "2026-12-30T08:21:43.436Z",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
       "stale": false,
       "id": "ubc-61b6d38279bba36e"
+    },
+    {
+      "id": "ohio-53108315044185-53108315046234",
+      "title": "Athens Jazz Festival - Jazz I & Percussion Ensemble",
+      "start": "2027-02-13T16:00:00-05:00",
+      "end": "2027-02-13T17:30:00-05:00",
+      "program": "Ohio University ensembles featured at the 2027 Jazz Festival.",
+      "event_url": "https://calendar.ohio.edu/event/concert-athens-jazz-festival-jazz-i-percussion-ensemble",
+      "stream_url": "https://www.youtube.com/@OhioUniversitySchoolofMusic",
+      "watch_kind": "channel",
+      "evidence_url": "https://calendar.ohio.edu/event/concert-athens-jazz-festival-jazz-i-percussion-ensemble",
+      "evidence": "The official event lists Join Stream and links the public Ohio University School of Music YouTube channel.",
+      "source": "ohio",
+      "institution": "Ohio University School of Music",
+      "timezone": "America/New_York",
+      "type": "Jazz",
+      "free": true,
+      "replay": "unknown",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
+      "stale": false
+    },
+    {
+      "title": "Dr. Marjorie Conrad Art Song Competition Finals",
+      "start": "2027-02-14T01:00:00.000Z",
+      "end": null,
+      "program": "",
+      "event_url": "https://events.bgsu.edu/event/dr-marjorie-conrad-art-song-competition-finals-021327",
+      "stream_url": "https://www.youtube.com/user/bgsumusic",
+      "watch_kind": "channel",
+      "evidence_url": "https://events.bgsu.edu/event/dr-marjorie-conrad-art-song-competition-finals-021327",
+      "evidence": "Official College of Musical Arts event is tagged Livestream and free; the school directs livestream viewers to its public YouTube channel.",
+      "id": "bgsu-53115624438731-53115636140045",
+      "watch_note": "Choose this performance on the school’s YouTube channel.",
+      "source": "bgsu",
+      "institution": "Bowling Green State University College of Musical Arts",
+      "timezone": "America/New_York",
+      "type": "Concert",
+      "free": true,
+      "replay": "unknown",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
+      "stale": false
+    },
+    {
+      "title": "Music Academy Showcase",
+      "start": "2027-02-14T01:00:00.000Z",
+      "end": null,
+      "program": "",
+      "event_url": "https://colburnschool.edu/calendar/events/music-academy-showcase-40/",
+      "stream_url": "https://colburnschool.edu/livestream/",
+      "watch_kind": "venue",
+      "evidence_url": "https://colburnschool.edu/livestream/",
+      "evidence": "Included on the official livestream page.",
+      "source": "colburn",
+      "institution": "Colburn School",
+      "timezone": "America/Los_Angeles",
+      "type": "Concert",
+      "free": true,
+      "replay": "unknown",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
+      "stale": false,
+      "id": "colburn-9d932e99b336ed98"
+    },
+    {
+      "title": "University Singers",
+      "start": "2027-02-14T01:30:00.000Z",
+      "end": null,
+      "program": "",
+      "event_url": "https://www.music.northwestern.edu/events/university-singers-4",
+      "stream_url": "https://music.northwestern.edu/live/galvin",
+      "watch_kind": "venue",
+      "evidence_url": "https://www.music.northwestern.edu/live",
+      "evidence": "Official livestream schedule provides a Watch Live venue link.",
+      "source": "northwestern",
+      "institution": "Northwestern Bienen School of Music",
+      "timezone": "America/Chicago",
+      "type": "Concert",
+      "free": true,
+      "replay": "unknown",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
+      "stale": false,
+      "id": "northwestern-0ec1c2791c4bc4d4"
+    },
+    {
+      "title": "SFCM Orchestra featuring Anthony Roth Costanzo and the SF Girls Chorus",
+      "type": "Orchestra",
+      "start": "2027-02-14T03:30:00.000Z",
+      "end": "2027-02-14T05:30:00.000Z",
+      "program": "Benjamin Britten: Four Sea Interludes from Peter Grimes, Op. 33AJason Gluck, conductor; Benjamin Britten: Young Person’s Guide to the Orchestra, Op. 34; Selections from CountertenorAnthony Roth Costanzo, countertenor; Claude Debussy: Nocturnes, CD 98 I. Nuages II. Fêtes III. SirènesSan Francisco Gir",
+      "event_url": "https://www.sfcm.edu/experience/performances/sfcm-orchestra-3/20270213",
+      "stream_url": "https://vimeo.com/event/1718470/8c981de8f2",
+      "watch_kind": "direct",
+      "evidence_url": "https://www.sfcm.edu/experience/performances/sfcm-orchestra-3/20270213",
+      "evidence": "Public event page provides a video livestream link and calendar dates.",
+      "source": "sfcm",
+      "institution": "San Francisco Conservatory of Music",
+      "timezone": "America/Los_Angeles",
+      "free": true,
+      "replay": "unknown",
+      "last_verified_at": "2026-12-31T08:21:08.059Z",
+      "stale": false,
+      "id": "sfcm-e9e89c21b86ab320"
     }
   ]
 }

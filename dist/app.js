@@ -2,6 +2,7 @@ import {calendar,dayKey,endTime,matches,safeUrl,periodRange} from './core.js';
 import {schoolInfo} from './schools.js';
 import {createShareButton} from './share.js';
 const $=id=>document.getElementById(id);
+if(location.hash==='#install')$('install').open=true;
 const timeZone=Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
 const filterIds=['source','type','query','region','country','size'];
 const state={period:'all',...Object.fromEntries(filterIds.map(id=>[id,''])),timeZone};

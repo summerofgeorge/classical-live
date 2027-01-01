@@ -182,3 +182,51 @@ footer{align-items:baseline}footer span:first-child{color:var(--ink)}footer a{co
 .event-title-link:focus-visible,.school-name-link:focus-visible{outline:3px solid var(--red);outline-offset:4px;border-radius:2px}
 #school-detail{scroll-margin-top:20px}
 .view-tabs{display:flex;gap:24px;border-bottom:1px solid var(--line);margin:0 0 24px}.view-tabs a{display:block;min-height:44px;padding:12px 2px;border-bottom:3px solid transparent;font-size:14px;font-weight:bold;text-decoration:none;color:var(--muted)}.view-tabs a[aria-current=page]{color:#a9272c;border-bottom-color:var(--red)}.view-tabs a:hover{color:var(--ink)}
+
+/* Phone setup stays folded while visitors browse the calendar. */
+.install {
+  margin: -10px 0 14px;
+  color: var(--muted);
+  font: 15px/1.55 Arial, Helvetica, sans-serif;
+  scroll-margin-top: 16px;
+}
+.install summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  width: fit-content;
+  padding: 7px 4px 7px 0;
+  color: #a9272c;
+  font: bold 15px/1.4 Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  list-style: none;
+}
+.install summary::-webkit-details-marker { display: none; }
+.install summary img { border-radius: 7px; }
+.install summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.install[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.install p { font-size: inherit; margin: 8px 0 14px; }
+.install-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 16px 36px;
+  padding-bottom: 8px;
+}
+.install-steps section { border-top: 1px solid var(--line); }
+.install-steps h2 { font: 23px/1.25 Georgia, serif; color: var(--ink); margin: 14px 0 10px; }
+.install-steps ol { padding-left: 1.4em; margin: 0; }
+.install-steps li { padding-left: 4px; margin-bottom: 8px; }
+.install-steps li::marker { font-weight: bold; color: #a9272c; }
+.install-steps strong { color: var(--ink); }
+.install-steps p { font-size: 14px; margin-bottom: 0; }
+@media (display-mode: standalone) {
+  .install { display: none; }
+}

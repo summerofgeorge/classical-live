@@ -20,9 +20,16 @@
   <meta name="twitter:image" content="https://classicalwatch.stringfestanalytics.com/social-card-v5.jpg">
   <meta name="twitter:image:alt" content="Classical Watch — Find free classical livestreams from the world’s music schools. A livestream guide by Stringfest Analytics, with its red seal and a cello photograph.">
   <meta name="theme-color" content="#1f2120">
-  <link rel="icon" href="./favicon.png" type="image/png" sizes="64x64">
-  <link rel="icon" href="./favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <meta name="application-name" content="Classical Watch">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Classical Watch">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=2">
+  <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=2">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="./favicon.svg">
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./app.js"></script>
   <script defer src="./analytics.js"></script>
@@ -33,6 +40,30 @@
   <main class="wrap">
     <div class="intro"><div><p class="eyebrow">A seat at the next concert.</p><h1>What’s playing?</h1><p>Free classical livestreams from conservatories and university music schools.</p></div><div class="time-note"><span>Your concert times</span><strong id="timezone">Local time</strong><span id="updated">Loading calendar…</span></div></div>
     <nav class="view-tabs" aria-label="Browse Classical Watch"><a href="./" aria-current="page">Concert list</a><a href="./map.html">School map</a></nav>
+    <details class="install" id="install">
+      <summary><img src="./apple-touch-icon.png?v=2" alt="" width="30" height="30">Add to your phone</summary>
+      <p>Add the music note to your Home Screen to open the concert calendar with one tap. You’ll need an internet connection.</p>
+      <div class="install-steps">
+        <section>
+          <h2>iPhone · Safari</h2>
+          <ol>
+            <li>Open Classical Watch in <strong>Safari</strong>.</li>
+            <li>Tap <strong>Share</strong> (the square with an up arrow). If it’s hidden, open the menu beside the address bar.</li>
+            <li>Choose <strong>Add to Home Screen</strong>. Turn on <strong>Open as Web App</strong> if shown, then tap <strong>Add</strong>.</li>
+          </ol>
+          <p>Missing that option? Scroll to <strong>Edit Actions</strong> and add it to the Share menu.</p>
+        </section>
+        <section>
+          <h2>Android · Chrome</h2>
+          <ol>
+            <li>Open Classical Watch in <strong>Chrome</strong>.</li>
+            <li>Tap the three dots (⋮) beside the address bar, then <strong>Install and create shortcut</strong>. Some versions say <strong>Add to Home screen</strong> or <strong>Install app</strong>.</li>
+            <li>Choose <strong>Install</strong> and follow the prompts.</li>
+          </ol>
+          <p>If you only see <strong>Create shortcut</strong>, you can use it to open the site in Chrome.</p>
+        </section>
+      </div>
+    </details>
     <p class="support-link">Enjoying Classical Watch? <a href="./support.html">Meet George and support the calendar</a>.</p>
     <details class="about" id="about">
       <summary>About Classical Watch</summary>
